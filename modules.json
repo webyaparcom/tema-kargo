@@ -1504,7 +1504,8 @@
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "logoimg": ""
       },
       "data": [],
       "veri": {
@@ -1638,7 +1639,7 @@
         "ar"
       ],
       "desing": {
-        "stil": "koyu",
+        "stil": "serit",
         "max": "1200px",
         "bgcolor": "var(--mx-site-primary, #2563eb)",
         "baslik": {
@@ -1660,11 +1661,24 @@
         "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 16%, transparent)",
         "accent": "var(--mx-site-primary-contrast, #ffffff)",
         "accentInk": "var(--mx-site-primary-contrast, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "desen": "cizgiler",
+        "title": {
+          "tr": "Rakamlarla ağımız",
+          "en": "Our network in numbers",
+          "ar": "شبكتنا بالأرقام"
+        },
+        "description": {
+          "tr": "Kurgusal demo verileri.",
+          "en": "Fictional demo figures.",
+          "ar": "بيانات تجريبية افتراضية."
+        }
       },
       "data": [
         {
-          "sayi": 120,
+          "deger": 120,
+          "sonek": "",
+          "ikon": "local_shipping",
           "etiket": {
             "tr": "Günlük teslim",
             "en": "Daily deliveries",
@@ -1677,7 +1691,9 @@
           }
         },
         {
-          "sayi": 14,
+          "deger": 14,
+          "sonek": "",
+          "ikon": "route",
           "etiket": {
             "tr": "Rota",
             "en": "Routes",
@@ -1690,8 +1706,9 @@
           }
         },
         {
-          "sayi": 98,
+          "deger": 98,
           "sonek": "%",
+          "ikon": "task",
           "etiket": {
             "tr": "Zamanında teslim",
             "en": "On-time delivery",
@@ -1704,7 +1721,9 @@
           }
         },
         {
-          "sayi": 24,
+          "deger": 24,
+          "sonek": "",
+          "ikon": "inventory",
           "etiket": {
             "tr": "Günlük palet",
             "en": "Daily pallets",
@@ -1738,7 +1757,7 @@
       "name": "Değer Çip Seç — çip bulutu ve tek açıklama paneli",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -2884,7 +2903,7 @@
       "local": "body",
       "desing": {
         "img": "lojistik-depo.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Nakliye Kargo",
@@ -3134,7 +3153,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-text, #111318)",
-        "text": "var(--mx-site-bg, #ffffff)",
+        "text": {
+          "tr": "Formu doldurun; iki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
+          "en": "Fill in the form; we reply within two business days. No data is stored on this demo site.",
+          "ar": "املأ النموذج وسنردّ خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "hizmetler",
         "number": "903420200105",
